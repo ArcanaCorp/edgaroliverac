@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { ArrowUpRight, MessageCircle, TrendingUp, BriefcaseBusiness, GraduationCap, Building2, ChevronRight } from "lucide-react";
 import { IconBrandFacebook, IconBrandInstagram } from "@tabler/icons-react";
+import CurrentYear from "@/component/CurrentYear";
 
 const whatsappUrl = "https://wa.me/51952685055?text=" + encodeURIComponent("Hola Edgar, vi tu página web y me gustaría conocer más sobre tus proyectos y oportunidades.");
 
@@ -83,7 +84,7 @@ export default function Page() {
             <footer className="site-footer">
                 <a className="wordmark footer-wordmark" href="#inicio"><span className="wordmark-mark">EO</span><span>EDGAR OLIVERA<span className="wordmark-dot">.</span></span></a>
                 <span className="footer-note">NEGOCIOS · INVERSIÓN · PROPÓSITO</span>
-                <span className="copyright">© {year} Edgar Olivera. Todos los derechos reservados.</span>
+                <span className="copyright">© <CurrentYear/> Edgar Olivera. Todos los derechos reservados.</span>
             </footer>
             <a className="whatsapp-float" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Abrir WhatsApp para contactar a Edgar"><MessageCircle size={25} /><span>Hablemos</span></a>
             <p className="disclaimer">El contenido de este sitio es informativo. Toda decisión de inversión requiere evaluación independiente; no se garantizan resultados ni rentabilidades.</p>
