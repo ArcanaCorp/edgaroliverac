@@ -1,3 +1,5 @@
+'use client';
+
 import Image from "next/image";
 import { ArrowUpRight, MessageCircle, TrendingUp, BriefcaseBusiness, GraduationCap, Building2, ChevronRight } from "lucide-react";
 import { IconBrandFacebook, IconBrandInstagram } from "@tabler/icons-react";
@@ -13,8 +15,6 @@ const areas = [
 ];
 
 export default function Page() {
-
-    const year = new Date().getFullYear();
 
     return (
         <main>
